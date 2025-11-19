@@ -1,0 +1,27 @@
+@font-face {
+	font-family: 'scdream';
+	font-weight: 200;
+	src: url('/font/SCDream2.eot');
+	src: url('/font/SCDream2.eot?#iefix') format('embedded-opentype'),
+	url('/font/SCDream2.woff') format('woff'),
+	url('/font/SCDream2.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'scdream';
+	font-weight: 400;
+	src: url('/font/SCDream4.eot');
+	src: url('/font/SCDream4.eot?#iefix') format('embedded-opentype'),
+	url('/font/SCDream4.woff') format('woff'),
+	url('/font/SCDream4.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'scdream';
+	font-weight: 600;
+	src: url('/font/SCDream6.eot');
+	src: url('/font/SCDream6.eot?#iefix') format('embedded-opentype'),
+	url('/font/SCDream6.woff') format('woff'),
+	url('/font/SCDream6.ttf') format('truetype');
+}
+
